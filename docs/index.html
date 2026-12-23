@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ESP32 Discord Chat Flasher</title>
+  <style>
+    body{font:16px system-ui,sans-serif;max-width:680px;margin:12vh auto;padding:0 20px;background:#202127;color:#f2f3f5}
+    h1{font-size:2rem}p{line-height:1.6;color:#c4c6ce}esp-web-install-button{display:block;margin:30px 0}
+    a{color:#c9a7ff}
+  </style>
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+</head>
+<body>
+  <h1>ESP32 Discord Chat</h1>
+  <p>Connect an ESP32 DevKit to your computer with USB, then select Install. Use Chrome or Microsoft Edge and approve the serial-port prompt. This installs the latest firmware release and erases existing flash contents.</p>
+  <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+  <p>After flashing, join the <strong>ESP32-Discord-Setup</strong> Wi-Fi network and open <a href="http://192.168.4.1/">http://192.168.4.1</a> to configure Wi-Fi and Discord.</p>
+</body>
+</html>
