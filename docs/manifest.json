@@ -1,0 +1,16 @@
+{
+  "name": "ESP32 Discord Chat",
+  "version": "1.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "https://github.com/kecktai54-beep/Discord-Chat-View/releases/latest/download/firmware.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
